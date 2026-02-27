@@ -1,6 +1,6 @@
 # Hi, I'm Luis Miguel 👋
 
-📊 Transitioning into Data Analytics
+📊 Data Analyst (Entry-Level)
 🐍 Learning Python & SQL
 📍 Indaiatuba, SP, Brazil
 💼 Open to opportunities
